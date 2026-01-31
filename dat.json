@@ -1,0 +1,109 @@
+{
+  "base_syllabus": {
+    "Semester 1": [
+      "Programming in C",
+      "Engineering Mathematics I",
+      "Physics",
+      "Engineering Graphics",
+      "Professional Communication"
+    ],
+    "Semester 2": [
+      "Data Structures",
+      "Discrete Mathematics",
+      "Object Oriented Programming",
+      "Digital Logic Design",
+      "Engineering Mathematics II"
+    ],
+    "Semester 3": [
+      "Database Management Systems",
+      "Operating Systems",
+      "Computer Networks",
+      "Software Engineering",
+      "Probability and Statistics"
+    ],
+    "Semester 4": [
+      "Design and Analysis of Algorithms",
+      "Web Technologies",
+      "Computer Architecture",
+      "Theory of Computation",
+      "Microprocessors"
+    ],
+    "Semester 5": [
+      "Compiler Design",
+      "Artificial Intelligence",
+      "Computer Graphics",
+      "Information Security",
+      "Elective I"
+    ],
+    "Semester 6": [
+      "Machine Learning",
+      "Cloud Computing",
+      "Mobile Application Development",
+      "Internet of Things",
+      "Elective II"
+    ],
+    "Semester 7": [
+      "Big Data Analytics",
+      "Blockchain Technology",
+      "Natural Language Processing",
+      "Elective III",
+      "Elective IV"
+    ],
+    "Semester 8": [
+      "Major Project",
+      "Industrial Training",
+      "Seminar Presentation"
+    ]
+  },
+
+  "internships": {
+    "AI": [
+      "AI/ML Intern at Tech Startup",
+      "Machine Learning Engineer Intern",
+      "Computer Vision Intern",
+      "Deep Learning Research Intern",
+      "AI Solutions Developer Intern"
+    ],
+    "Software": [
+      "Software Developer Intern",
+      "Full Stack Developer Intern",
+      "Backend Engineer Intern",
+      "Frontend Developer Intern",
+      "Mobile App Developer Intern"
+    ],
+    "Data": [
+      "Data Analyst Intern",
+      "Data Science Intern",
+      "Business Intelligence Intern",
+      "Data Engineer Intern",
+      "Analytics Consultant Intern"
+    ]
+  },
+
+  "projects": {
+    "AI": [
+      "Chatbot using NLP and Deep Learning",
+      "Face Recognition Attendance System",
+      "AI-Powered Medical Diagnosis System",
+      "Sentiment Analysis Tool",
+      "Autonomous Vehicle Navigation System",
+      "AI-Based Recommendation Engine"
+    ],
+    "Software": [
+      "Student Management System with MERN Stack",
+      "E-Commerce Platform with Payment Integration",
+      "Social Media Application",
+      "Real-Time Chat Application",
+      "Inventory Management System",
+      "Online Learning Platform"
+    ],
+    "Data": [
+      "Sales Prediction and Forecasting System",
+      "Interactive Data Visualization Dashboard",
+      "Customer Churn Prediction Model",
+      "Stock Market Analysis Tool",
+      "COVID-19 Data Analysis Dashboard",
+      "Retail Analytics Platform"
+    ]
+  }
+}
